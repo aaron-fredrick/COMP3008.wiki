@@ -1,4 +1,3 @@
-# COMP3008 Distributed Computing Wiki
 
 This wiki is a student-friendly textbook for distributed computing, .NET, WPF, WCF, polling, duplex callbacks, and the actual COMP3008 chat implementation.
 
